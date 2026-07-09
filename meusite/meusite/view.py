@@ -5,3 +5,4 @@ def teste_view(request):
 
 def index_view(request):
     return HttpResponse("<h1>Bem-vindo à página inicial!</h1><p style='color: blue;'>Agora meu sistema está em desenvolvimento.</p>")
+
